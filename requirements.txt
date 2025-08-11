@@ -1,0 +1,15 @@
+transformers>=4.41.0
+accelerate>=0.33.0
+safetensors>=0.4.3
+Pillow>=10.3.0
+tqdm>=4.66.4
+streamlit>=1.36.0
+requests>=2.32.0
+python-dotenv>=1.0.1
+
+# NOTE: Install PyTorch separately for your platform:
+# macOS CPU:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+# Linux CPU:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+# Or follow: https://pytorch.org/get-started/locally/
