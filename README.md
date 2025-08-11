@@ -1,8 +1,7 @@
-<<<<<<< HEAD
-# vlm-cpu
-Run pretrained BLIP for image captioning and BLIP-2 for visual question answering entirely on CPU. Simple Streamlit app and CLI. Works offline with Hugging Face models, supports local images/URLs, and caches models for faster reuse.
-=======
-# Vision-Language Model (CPU) using Pretrained Models
+
+# Vision-Language Model (CPU) using Pretrained Models:
+
+### Run pretrained BLIP for image captioning and BLIP-2 for visual question answering entirely on CPU. Simple Streamlit app and CLI. Works offline with Hugging Face models, supports local images/URLs, and caches models for faster reuse.
 
 This repo provides a minimal, CPU-friendly Vision-Language setup using pretrained models from Hugging Face:
 
@@ -77,4 +76,3 @@ streamlit run streamlit_app.py --server.address 0.0.0.0 --server.port 7860
 
 - Swap in other VLMs (e.g., LLaVA, Florence-2) by creating another loader in `src/vlm/`.
 - Add batching, caching, or quantization (e.g., `bitsandbytes` for GPU) if needed.
->>>>>>> 523a7d9 (Initial commit: CPU-only VLM with Streamlit UI)
